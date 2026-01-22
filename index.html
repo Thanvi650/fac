@@ -1,0 +1,33 @@
+<html> 
+  <head> 
+  <title>D&F</title>
+  </head> 
+  <body> 
+    <button onclick="date()">view Date</button> 
+    <input type="text" id="datebox" readonly /> 
+    <button onclick="factorial()">Calculate Factorial</button> 
+    <script> 
+      function date() { 
+        document.getElementById("datebox").value = 
+          new Date().toLocaleDateString(); 
+      } 
+      function factorial() { 
+        const n = parseInt( 
+          prompt("Enter a number:"), 
+        ); 
+        if (isNaN(n) || n < 0) { 
+          alert("Please enter a valid non-negative number"); 
+          return; 
+        } 
+        let f = 1; 
+        for (let i = 1; i <= n; i++) { 
+          f *= i; 
+        } 
+        alert("The factorial of " + n + " is " + f); 
+      } 
+    </script> 
+	
+	
+		
+  </body> 
+</html>
